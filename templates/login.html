@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Admin Login</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body {
+
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: linear-gradient(
+                135deg,
+                #667eea,
+                #764ba2
+            );
+
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .login-box {
+
+            width: 380px;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            background: rgba(255,255,255,0.15);
+
+            backdrop-filter: blur(15px);
+
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+            text-align: center;
+
+            color: white;
+
+            animation: fadeIn 0.8s ease;
+        }
+
+        .logo {
+
+            font-size: 60px;
+
+            margin-bottom: 10px;
+        }
+
+        h2 {
+
+            margin-bottom: 25px;
+
+            font-size: 28px;
+        }
+
+        input {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin: 12px 0;
+
+            border: none;
+
+            border-radius: 10px;
+
+            outline: none;
+
+            font-size: 15px;
+        }
+
+        input:focus {
+
+            box-shadow: 0 0 8px #ffffff;
+        }
+
+        button {
+
+            margin-top: 15px;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: linear-gradient(
+                45deg,
+                #ff6ec4,
+                #7873f5
+            );
+
+            color: white;
+
+            font-size: 16px;
+
+            cursor: pointer;
+
+            width: 100%;
+
+            transition: 0.3s;
+
+            font-weight: bold;
+        }
+
+        button:hover {
+
+            transform: scale(1.03);
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .footer {
+
+            margin-top: 20px;
+
+            font-size: 13px;
+
+            opacity: 0.8;
+        }
+
+        @keyframes fadeIn {
+
+            from {
+
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:450px){
+
+            .login-box{
+
+                width:90%;
+                padding:30px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <div class="logo">🎓</div>
+
+        <h2>
+
+            <i class="fas fa-user-shield"></i>
+
+            Admin Login
+
+        </h2>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Enter Username"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter Password"
+                required
+            >
+
+            <button type="submit">
+
+                <i class="fas fa-sign-in-alt"></i>
+
+                Login
+
+            </button>
+
+        </form>
+
+        <div class="footer">
+
+            Smart Examination Seating Management System
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

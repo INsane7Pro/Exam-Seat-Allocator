@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Upload Files</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body {
+
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background: linear-gradient(
+                135deg,
+                #667eea,
+                #764ba2
+            );
+
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .upload-box {
+
+            width: 450px;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            background: rgba(255,255,255,0.15);
+
+            backdrop-filter: blur(15px);
+
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+            text-align: center;
+
+            color: white;
+
+            animation: fadeIn 0.8s ease;
+        }
+
+        .upload-icon {
+
+            font-size: 60px;
+
+            margin-bottom: 10px;
+        }
+
+        h1 {
+
+            margin-bottom: 25px;
+
+            font-size: 32px;
+        }
+
+        .file-box {
+
+            margin: 18px 0;
+
+            text-align: left;
+        }
+
+        .file-box p {
+
+            margin-bottom: 8px;
+
+            font-weight: bold;
+        }
+
+        input[type="file"] {
+
+            width: 100%;
+
+            padding: 12px;
+
+            border-radius: 10px;
+
+            border: none;
+
+            background: white;
+
+            color: black;
+
+            cursor: pointer;
+        }
+
+        button {
+
+            margin-top: 25px;
+
+            width: 100%;
+
+            padding: 14px;
+
+            border-radius: 10px;
+
+            border: none;
+
+            background: linear-gradient(
+                45deg,
+                #ff6ec4,
+                #7873f5
+            );
+
+            color: white;
+
+            font-size: 17px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            font-weight: bold;
+        }
+
+        button:hover {
+
+            transform: scale(1.03);
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .logout {
+
+            margin-top: 25px;
+        }
+
+        .logout a {
+
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 15px;
+
+            transition: 0.3s;
+        }
+
+        .logout a:hover {
+
+            color: #ffd700;
+        }
+
+        .footer {
+
+            margin-top: 20px;
+
+            font-size: 13px;
+
+            opacity: 0.8;
+        }
+
+        @keyframes fadeIn {
+
+            from {
+
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media(max-width:500px){
+
+            .upload-box{
+
+                width:90%;
+                padding:30px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="upload-box">
+
+        <div class="upload-icon">📂</div>
+
+        <h1>Upload Files</h1>
+
+        <form
+            action="/generate"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <div class="file-box">
+
+                <p>
+                    <i class="fas fa-user-graduate"></i>
+                    Upload Student File
+                </p>
+
+                <input
+                    type="file"
+                    name="students"
+                    required
+                >
+
+            </div>
+
+            <div class="file-box">
+
+                <p>
+                    <i class="fas fa-school"></i>
+                    Upload Room File
+                </p>
+
+                <input
+                    type="file"
+                    name="rooms"
+                    required
+                >
+
+            </div>
+
+            <button type="submit">
+
+                <i class="fas fa-magic"></i>
+
+                Generate Seating Plan
+
+            </button>
+
+        </form>
+
+        <div class="logout">
+
+            <a href="/logout">
+
+                <i class="fas fa-sign-out-alt"></i>
+
+                Logout
+
+            </a>
+
+        </div>
+
+        <div class="footer">
+
+            Smart Examination Seating Management System
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
